@@ -1,0 +1,28 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>India's economy in official numbers</title>
+<meta name="description" content="Growth, prices, trade, public finances, jobs and states, from official Indian data with fact-checked AI insights.">
+<link rel="stylesheet" href="style.css">
+<script type="module" src="app.js"></script>
+</head>
+<body>
+<header class="mast">
+  <h1>India's economy in official numbers</h1>
+  <p id="lede"></p>
+</header>
+<div class="bar">
+  <nav aria-label="Sections"><a href="#ask">Ask</a><a href="#growth">Growth</a><a href="#prices">Prices</a><a href="#trade">Trade</a><a href="#finances">Public finances</a><a href="#jobs">Jobs</a><a href="#states">States</a></nav>
+  <fieldset id="range"><legend>Period shown</legend>
+    <label><input type="radio" name="range" value="5" checked><span>5 years</span></label>
+    <label><input type="radio" name="range" value="10"><span>10 years</span></label>
+    <label><input type="radio" name="range" value="100"><span>All</span></label>
+  </fieldset>
+</div>
+<main id="main"><p id="status">Loading data…</p></main>
+<footer id="foot"></footer>
+<div id="tip" role="status" hidden></div>
+</body>
+</html>

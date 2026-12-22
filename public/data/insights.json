@@ -1,0 +1,370 @@
+{
+ "author": "Claude (claude-opus-5-6, in a Claude Code session)",
+ "writtenAt": "2026-12-22",
+ "dataFetchedAt": "2026-12-22",
+ "sections": [
+  {
+   "id": "overview",
+   "headline": "Growth is strong, but prices are climbing much faster than a year ago.",
+   "body": "The economy grew 7.9% in Q2 2026-27 compared with a year earlier. Over the past year, though, consumer inflation went from 0.7% to 6.2%, led by food. Unemployment was 4.7% in November 2026, the same as a year before.",
+   "caution": "Last year's inflation was unusually low, which makes this year's rise look steeper. Growth figures are also revised several times after they are first published.",
+   "evidence": [
+    {
+     "label": "Real GDP growth",
+     "series": "gdp_growth",
+     "t": "2026-27 Q2",
+     "value": 7.9
+    },
+    {
+     "label": "Consumer inflation",
+     "series": "cpi_inflation",
+     "t": "2026-11",
+     "value": 6.17
+    },
+    {
+     "label": "Consumer inflation",
+     "series": "cpi_inflation",
+     "t": "2025-11",
+     "value": 0.71
+    },
+    {
+     "label": "Unemployment, age 15+",
+     "series": "unemployment",
+     "t": "2026-11",
+     "value": 4.7
+    },
+    {
+     "label": "Unemployment, age 15+",
+     "series": "unemployment",
+     "t": "2025-11",
+     "value": 4.7
+    }
+   ],
+   "derived": []
+  },
+  {
+   "id": "growth",
+   "headline": "Finance, construction and factories are driving growth of 7.9%.",
+   "body": "Finance, property and professional services grew 11.8% in Q2 2026-27, construction 9.8% and manufacturing 9.3%. Farming grew only 2.1%, and mining shrank by 5.2%. Industrial production rose 13.2% in October 2026, well above the 6.3% of the month before.",
+   "caution": "The October jump is flattered by a weak month to compare with: output fell 0.9% in October 2025. One possible reason is festival timing, which moves working days between months.",
+   "evidence": [
+    {
+     "label": "Real GDP growth",
+     "series": "gdp_growth",
+     "t": "2026-27 Q2",
+     "value": 7.9
+    },
+    {
+     "label": "Finance, property and professional services",
+     "series": "sector:Financial, Real Estate & Professional Services",
+     "t": "2026-27 Q2",
+     "value": 11.8
+    },
+    {
+     "label": "Construction",
+     "series": "sector:Construction",
+     "t": "2026-27 Q2",
+     "value": 9.8
+    },
+    {
+     "label": "Manufacturing",
+     "series": "sector:Manufacturing",
+     "t": "2026-27 Q2",
+     "value": 9.3
+    },
+    {
+     "label": "Farming, forestry and fishing",
+     "series": "sector:Agriculture, Livestock, Forestry and Fishing",
+     "t": "2026-27 Q2",
+     "value": 2.1
+    },
+    {
+     "label": "Mining",
+     "series": "sector:Mining and Quarrying",
+     "t": "2026-27 Q2",
+     "value": -5.2
+    },
+    {
+     "label": "Industrial production growth",
+     "series": "iip_growth",
+     "t": "2026-10",
+     "value": 13.2
+    },
+    {
+     "label": "Industrial production growth",
+     "series": "iip_growth",
+     "t": "2026-09",
+     "value": 6.3
+    },
+    {
+     "label": "Industrial production growth",
+     "series": "iip_growth",
+     "t": "2025-10",
+     "value": -0.9
+    }
+   ],
+   "derived": []
+  },
+  {
+   "id": "prices",
+   "headline": "Consumer inflation has risen every month since October 2025.",
+   "body": "It reached 6.2% in November 2026, up from 0.3% in October 2025. Food and beverages rose 8.6%, after falling 2.8% a year earlier. Wholesale prices, which businesses pay, rose 11.9%, having jumped from 4.0% in March 2026 to 8.4% in April.",
+   "caution": "Wholesale costs do not always reach shoppers, so the gap is a possible warning sign and not a forecast. The consumer index also moved to a new basket and base year in January 2026, so comparisons across that date are approximate.",
+   "evidence": [
+    {
+     "label": "Consumer inflation",
+     "series": "cpi_inflation",
+     "t": "2026-11",
+     "value": 6.17
+    },
+    {
+     "label": "Consumer inflation",
+     "series": "cpi_inflation",
+     "t": "2025-10",
+     "value": 0.25
+    },
+    {
+     "label": "Food and beverages inflation",
+     "series": "food_inflation",
+     "t": "2026-11",
+     "value": 8.64
+    },
+    {
+     "label": "Food and beverages inflation",
+     "series": "food_inflation",
+     "t": "2025-11",
+     "value": -2.78
+    },
+    {
+     "label": "Wholesale inflation",
+     "series": "wpi_inflation",
+     "t": "2026-11",
+     "value": 11.92
+    },
+    {
+     "label": "Wholesale inflation",
+     "series": "wpi_inflation",
+     "t": "2026-03",
+     "value": 3.98
+    },
+    {
+     "label": "Wholesale inflation",
+     "series": "wpi_inflation",
+     "t": "2026-04",
+     "value": 8.36
+    }
+   ],
+   "derived": []
+  },
+  {
+   "id": "trade",
+   "headline": "Trade is now a bigger share of the economy, on both sides.",
+   "body": "Imports of goods and services were 29.1% of GDP in Q2 2026-27, up from 26.3% a year earlier. Exports rose to 26.4% from 23.0%, so the gap narrowed. India buys far more goods than it sells, by $282.8 billion in 2024-25, yet its overall current account deficit was only 0.6% of GDP because services and money sent home offset most of it.",
+   "caution": "These shares use current prices, so dearer goods can raise them even if volumes do not change. The goods and current account figures here stop at 2024-25.",
+   "evidence": [
+    {
+     "label": "Imports, share of GDP",
+     "series": "imports_gdp",
+     "t": "2026-27 Q2",
+     "value": 29.11
+    },
+    {
+     "label": "Imports, share of GDP",
+     "series": "imports_gdp",
+     "t": "2025-26 Q2",
+     "value": 26.32
+    },
+    {
+     "label": "Exports, share of GDP",
+     "series": "exports_gdp",
+     "t": "2026-27 Q2",
+     "value": 26.41
+    },
+    {
+     "label": "Exports, share of GDP",
+     "series": "exports_gdp",
+     "t": "2025-26 Q2",
+     "value": 23.03
+    },
+    {
+     "label": "Current account balance",
+     "series": "current_account",
+     "t": "2024-25",
+     "value": -0.6
+    }
+   ],
+   "derived": [
+    {
+     "label": "Goods imports minus exports in 2024-25, US$ billion",
+     "op": "a_minus_b",
+     "a": {
+      "series": "goods_imports",
+      "t": "2024-25"
+     },
+     "b": {
+      "series": "goods_exports",
+      "t": "2024-25"
+     },
+     "value": 282.8
+    }
+   ]
+  },
+  {
+   "id": "finances",
+   "headline": "Government debt is below its pandemic peak but still above 2019.",
+   "body": "Combined central and state debt was 84.3% of GDP in 2025, down from 90.4% in 2020 but above the 76.5% of 2019. The yearly budget deficit has narrowed from 13.1% of GDP in 2020 to 7.4%. The IMF projects debt falling slowly to 75.1% by 2031.",
+   "caution": "The IMF combines the centre and the states, so these figures are higher than the central government deficit usually quoted in the news. Projections depend on growth holding up.",
+   "evidence": [
+    {
+     "label": "Government debt",
+     "series": "govt_debt",
+     "t": "2025",
+     "value": 84.3
+    },
+    {
+     "label": "Government debt",
+     "series": "govt_debt",
+     "t": "2020",
+     "value": 90.4
+    },
+    {
+     "label": "Government debt",
+     "series": "govt_debt",
+     "t": "2019",
+     "value": 76.5
+    },
+    {
+     "label": "Government debt (projection)",
+     "series": "govt_debt",
+     "t": "2031",
+     "value": 75.1
+    },
+    {
+     "label": "Budget balance",
+     "series": "govt_balance",
+     "t": "2020",
+     "value": -13.1
+    },
+    {
+     "label": "Budget balance",
+     "series": "govt_balance",
+     "t": "2025",
+     "value": -7.4
+    }
+   ],
+   "derived": []
+  },
+  {
+   "id": "jobs",
+   "headline": "Far more women are in the labour force, but young people still struggle for work.",
+   "body": "The share of women working or looking for work rose from 23.3% in 2017-18 to 41.7% in 2023-24. For men it is 78.8%. Among people aged 15 to 29, unemployment was 14.0% in November 2026, about three times the overall 4.7%.",
+   "caution": "The survey counts unpaid work in a family farm or business as employment, so more women in the labour force does not always mean more paid jobs. The yearly and monthly charts also measure work differently, so do not compare them directly.",
+   "evidence": [
+    {
+     "label": "Women in the labour force",
+     "series": "women_lfpr",
+     "t": "2017-18",
+     "value": 23.3
+    },
+    {
+     "label": "Women in the labour force",
+     "series": "women_lfpr",
+     "t": "2023-24",
+     "value": 41.7
+    },
+    {
+     "label": "Men in the labour force",
+     "series": "men_lfpr",
+     "t": "2023-24",
+     "value": 78.8
+    },
+    {
+     "label": "Unemployment, age 15-29",
+     "series": "youth_unemployment",
+     "t": "2026-11",
+     "value": 14
+    },
+    {
+     "label": "Unemployment, age 15+",
+     "series": "unemployment",
+     "t": "2026-11",
+     "value": 4.7
+    }
+   ],
+   "derived": [
+    {
+     "label": "Youth unemployment divided by overall unemployment",
+     "op": "a_over_b",
+     "a": {
+      "series": "youth_unemployment",
+      "t": "2026-11"
+     },
+     "b": {
+      "series": "unemployment",
+      "t": "2026-11"
+     },
+     "value": 3
+    }
+   ]
+  },
+  {
+   "id": "states",
+   "headline": "The national average hides very different states.",
+   "body": "In November 2026 consumer inflation ranged from 2.8% in Mizoram to 9.1% in Puducherry. Income per person in Karnataka is 5.7 times that of Bihar. In 2025, 66.7% of women in Sikkim were in the labour force, against 13.1% in Delhi.",
+   "caution": "Small states and union territories have small survey samples, so their figures can swing. Income uses current prices and does not adjust for the lower cost of living in poorer states.",
+   "evidence": [
+    {
+     "label": "Inflation, Mizoram",
+     "series": "state:Mizoram:inflation",
+     "t": "2026-11",
+     "value": 2.8
+    },
+    {
+     "label": "Inflation, Puducherry",
+     "series": "state:Puducherry:inflation",
+     "t": "2026-11",
+     "value": 9.13
+    },
+    {
+     "label": "Income per person, Karnataka",
+     "series": "state:Karnataka:income",
+     "t": "2025-26",
+     "value": 433326
+    },
+    {
+     "label": "Income per person, Bihar",
+     "series": "state:Bihar:income",
+     "t": "2025-26",
+     "value": 76300
+    },
+    {
+     "label": "Women in the labour force, Sikkim",
+     "series": "state:Sikkim:women_lfpr",
+     "t": "2025",
+     "value": 66.7
+    },
+    {
+     "label": "Women in the labour force, Delhi",
+     "series": "state:Delhi:women_lfpr",
+     "t": "2025",
+     "value": 13.1
+    }
+   ],
+   "derived": [
+    {
+     "label": "Karnataka income divided by Bihar income",
+     "op": "a_over_b",
+     "a": {
+      "series": "state:Karnataka:income",
+      "t": "2025-26"
+     },
+     "b": {
+      "series": "state:Bihar:income",
+      "t": "2025-26"
+     },
+     "value": 5.7
+    }
+   ]
+  }
+ ]
+}

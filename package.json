@@ -1,0 +1,21 @@
+{
+  "name": "india-econ-dashboard",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "Dashboard of official Indian economic data with fact-checked AI insights",
+  "scripts": {
+    "data": "node scripts/fetch-data.js",
+    "insights": "node scripts/generate-insights.js",
+    "check": "node scripts/check-insights.js",
+    "test": "node --test",
+    "start": "node scripts/serve.js"
+  },
+  "engines": {
+    "node": ">=20"
+  },
+  "dependencies": {
+    "@anthropic-ai/sdk": "^1.24.0",
+    "zod": "^4.6.7"
+  }
+}
